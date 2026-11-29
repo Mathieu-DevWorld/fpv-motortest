@@ -1,0 +1,13 @@
+# Rapports générés localement
+reports/
+*.csv
+rapport_moteurs_*.html
+
+# Python & PyInstaller
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+.venv/
+venv/
